@@ -48,18 +48,18 @@ Tested on POCO M6 Pro 4G. An earlier version also ran on Redmi Note 13 4G. Other
 5. Tap **Apply**.
 
 ### ScreenShoot
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 22 (1)" src="https://github.com/user-attachments/assets/3cdd4c14-f708-4737-9397-2e013334a8e5" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 21" src="https://github.com/user-attachments/assets/d37a24a7-7fd4-4e66-8c97-697e75c338b9" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 21 (2)" src="https://github.com/user-attachments/assets/45124218-65a1-48ce-a67d-bd8b295abd52" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 21 (1)" src="https://github.com/user-attachments/assets/885de220-6ee4-4eac-82a1-92568f4cec30" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 18" src="https://github.com/user-attachments/assets/8f63321a-b185-49b9-ae2a-28c0d73bd482" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 58" src="https://github.com/user-attachments/assets/963d9446-cfbc-4292-87a6-cc0c3d9a6a45" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 57" src="https://github.com/user-attachments/assets/a8389a1f-adac-4f04-9ee8-36a09ea6359c" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 57 (1)" src="https://github.com/user-attachments/assets/35c37aba-fed0-499a-b4b8-6a0ce68a5f00" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 56" src="https://github.com/user-attachments/assets/a690f134-d2b3-4151-9976-91d572306070" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 56 (1)" src="https://github.com/user-attachments/assets/dc06b6ea-0333-4f0b-b5cf-890eb32903f4" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 22" src="https://github.com/user-attachments/assets/30857eae-eeb2-414e-89d6-09bd98ff2391" />
-<img width="540" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 22 (2)" src="https://github.com/user-attachments/assets/c6877777-62a7-44e4-8778-ee2dab086c28" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 22 (1)" src="https://github.com/user-attachments/assets/3cdd4c14-f708-4737-9397-2e013334a8e5" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 21" src="https://github.com/user-attachments/assets/d37a24a7-7fd4-4e66-8c97-697e75c338b9" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 21 (2)" src="https://github.com/user-attachments/assets/45124218-65a1-48ce-a67d-bd8b295abd52" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 21 (1)" src="https://github.com/user-attachments/assets/885de220-6ee4-4eac-82a1-92568f4cec30" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 18" src="https://github.com/user-attachments/assets/8f63321a-b185-49b9-ae2a-28c0d73bd482" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 58" src="https://github.com/user-attachments/assets/963d9446-cfbc-4292-87a6-cc0c3d9a6a45" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 57" src="https://github.com/user-attachments/assets/a8389a1f-adac-4f04-9ee8-36a09ea6359c" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 57 (1)" src="https://github.com/user-attachments/assets/35c37aba-fed0-499a-b4b8-6a0ce68a5f00" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 56" src="https://github.com/user-attachments/assets/a690f134-d2b3-4151-9976-91d572306070" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 41 56 (1)" src="https://github.com/user-attachments/assets/dc06b6ea-0333-4f0b-b5cf-890eb32903f4" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 22" src="https://github.com/user-attachments/assets/30857eae-eeb2-414e-89d6-09bd98ff2391" />
+<img width="520" height="960" alt="WhatsApp Image 2026-12-30 at 11 42 22 (2)" src="https://github.com/user-attachments/assets/c6877777-62a7-44e4-8778-ee2dab086c28" />
 
 
 ### If something goes wrong
