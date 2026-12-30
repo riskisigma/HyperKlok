@@ -22,7 +22,7 @@ LSPosed module that adds 5 big lock screen clocks to HyperOS 3. They sit in the 
 ### Requirements
 
 - HyperOS 3 on Android 16
-- Root (KernelSU, Magisk or similar)
+- Root or Temproot(KernelSU, Magisk or similar)
 - Zygisk and LSPosed
 
 You do not need a module that disables signature verification, and no system app is replaced.
@@ -58,60 +58,9 @@ Tested on POCO M6 Pro 4G. An earlier version also ran on Redmi Note 13 4G. Other
 adb shell settings get global riskigma_big_clock_salah
 ```
 
-## Bahasa Indonesia
-
-### Fitur
-
-- 5 gaya: Tebal, Tinggi, Ramping, Tumpuk tebal, Tumpuk tipis
-- Jalan di layar kunci, always-on display, dan pustaka gaya
-- Efek depth: objek di wallpaper bisa ada di depan angkanya
-- Jam bisa digeser ke atas atau bawah lewat editor
-- 3 ukuran buat jam Tinggi: Small, Medium, Large
-- Font, ketebalan, dan warna diatur dari editor HyperOS biasa
-- Mengecil jadi satu baris kalau ada notifikasi
-- Jam bawaan nggak diubah
-
-### Yang dibutuhin
-
-- HyperOS 3 dengan Android 16
-- Root (KernelSU, Magisk, atau sejenisnya)
-- Zygisk dan LSPosed
-
-Nggak butuh modul disable signature verification, dan nggak ada app sistem yang diganti.
-
-Udah dites di POCO M6 Pro 4G. Versi sebelumnya juga jalan di Redmi Note 13 4G. HP lain belum dites.
-
-### Cara pasang
-
-1. Download `HyperKlok.apk` dari [Releases](../../releases), terus pasang. Kalau update, timpa aja versi lamanya.
-2. Buka LSPosed > Modul > HyperKlok, terus aktifin.
-3. Centang 3 app ini:
-   - System UI (`com.android.systemui`)
-   - Always-on display (`com.miui.aod`)
-   - Themes (`com.android.thememanager`)
-4. Reboot.
-
-### Cara pakai
-
-1. Buka Settings > Personalisation, terus pilih **New set** atau edit yang lagi dipakai.
-2. Pilih kartu HyperKlok di baris Classic, atau tap jamnya buat ganti gaya.
-3. Buat geser jam, tahan angkanya sampai geter, terus tarik ke atas atau bawah.
-4. Buat ganti ukuran, pilih jam Tinggi, tap jamnya, terus buka tab **Fonts**.
-5. Tap **Apply**.
-
-### Kalau ada masalah
-
-- Kalau System UI restart 4 kali berturut-turut dalam waktu dekat, modulnya mati sendiri. Tunggu 2 menit, terus restart HP buat nyoba lagi.
-- Buat ngehapus, matiin modulnya di LSPosed terus reboot. Jamnya balik ke Classic biasa.
-- Kalau kartu di Personalisation masih nampilin jam lama habis update, reboot.
-- Kalau lapor bug, sertain tipe HP, versi HyperOS, dan hasil perintah ini:
-
-```
-adb shell settings get global riskigma_big_clock_salah
-```
-
 ## Credits
 
 Made by [riskisigma](https://github.com/riskisigma).
+Telegram [module-Tmproot](https://t.me/module_temproot)
 
-Not affiliated with Xiaomi. Use at your own risk.
+Not affiliated with Xiaomi. Use at your own risk.DWYOR
