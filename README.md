@@ -37,7 +37,7 @@ Tested on POCO M6 Pro 4G. An earlier version also ran on Redmi Note 13 4G. Other
    - System UI (`com.android.systemui`)
    - Always-on display (`com.miui.aod`)
    - Themes (`com.android.thememanager`)
-4. Reboot.
+4. Restart System UI.
 
 ### How to use
 
